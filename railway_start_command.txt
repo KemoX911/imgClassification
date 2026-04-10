@@ -1,0 +1,5 @@
+Start command for Railway:
+python server_upload_predict_railway.py
+
+Alternative:
+uvicorn server_upload_predict_railway:app --host 0.0.0.0 --port $PORT
